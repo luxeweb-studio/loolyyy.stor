@@ -227,35 +227,26 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // ==========================================
-        // 🛒 YOUR PRODUCT DATABASE
-        // ==========================================
+      // ==========================================
+// 🔄 جلب المنتجات ديناميكياً من ملف JSON
+// ==========================================
 
-        const suitsData = [];
-        for (let i = 1; i <= 12; i++) {
-            suitsData.push({
-                name: `Luxury Suit - ${i}`,
-                price: 1100,
-                image: `suit-${i}.jpg`
-            });
-        }
+async function loadProducts() {
+    try {
+        // جلب ملف البيانات
+        const response = await fetch('products.json');
+        const data = await response.json();
 
-        const dressesData = [
-            { name: "Elegant Dress Collection", price: 700, image: "dress-1.jpg" },
-            { name: "Elegant Dress Collection", price: 750, image: "dress-2.jpg" },
-            { name: "Elegant Dress Collection", price: 750, image: "dress-3.jpg" },
-            { name: "Elegant Dress Collection", price: 750, image: "dress-4.jpg" },
-        ];
+        // تشغيل وعرض المنتجات في الصفحة بناءً على البيانات المستلمة
+        renderGridProducts(data.suits, 'suits-container');
+        renderGridProducts(data.dresses, 'dresses-container');
+    } catch (error) {
+        console.error("خطأ في تحميل ملف المنتجات:", error);
+    }
+}
 
-        // ==========================================
-        // ⚙️ AUTOMATIC GENERATOR LOGIC
-        // ==========================================
-
-        function renderGridProducts(productList, containerId) {
-            const container = document.getElementById(containerId);
-            if (!container) return;
-            let delay = 100;
-
+// استدعاء الدالة لتحميل المنتجات بمجرد فتح الصفحة
+loadProducts();
             productList.forEach((product, index) => {
                 const uniqueId = containerId + '-' + index;
                 const html = `
