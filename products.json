@@ -1,0 +1,22 @@
+{
+  "suits": [
+    { "name": "Luxury Suit - 1", "price": 1100, "image": "suit-1.jpg" },
+    { "name": "Luxury Suit - 2", "price": 1100, "image": "suit-2.jpg" },
+    { "name": "Luxury Suit - 3", "price": 1100, "image": "suit-3.jpg" },
+    { "name": "Luxury Suit - 4", "price": 1100, "image": "suit-4.jpg" },
+    { "name": "Luxury Suit - 5", "price": 1100, "image": "suit-5.jpg" },
+    { "name": "Luxury Suit - 6", "price": 1100, "image": "suit-6.jpg" },
+    { "name": "Luxury Suit - 7", "price": 1100, "image": "suit-7.jpg" },
+    { "name": "Luxury Suit - 8", "price": 1100, "image": "suit-8.jpg" },
+    { "name": "Luxury Suit - 9", "price": 1100, "image": "suit-9.jpg" },
+    { "name": "Luxury Suit - 10", "price": 1100, "image": "suit-10.jpg" },
+    { "name": "Luxury Suit - 11", "price": 1100, "image": "suit-11.jpg" },
+    { "name": "Luxury Suit - 12", "price": 1100, "image": "suit-12.jpg" }
+  ],
+  "dresses": [
+    { "name": "Elegant Dress Collection", "price": 700, "image": "dress-1.jpg" },
+    { "name": "Elegant Dress Collection", "price": 750, "image": "dress-2.jpg" },
+    { "name": "Elegant Dress Collection", "price": 750, "image": "dress-3.jpg" },
+    { "name": "Elegant Dress Collection", "price": 750, "image": "dress-4.jpg" }
+  ]
+}
